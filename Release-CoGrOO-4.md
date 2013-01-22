@@ -8,6 +8,10 @@
 
 - Criar formulário de criação e edição de regras no Comunidade (dificuldade 3/5)
 
+  Algo inicialmente simples e semelhante ao LT: http://www.languagetool.org/ruleeditor/
+
+  Sofisticar para usar tags, lema, referências etc.
+
 - Acabar o WordCombinationChecker: não funciona por exemplo para Namorar (em casa) 
 
 # CoGrOO 4.1.0
