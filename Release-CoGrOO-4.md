@@ -12,7 +12,9 @@
 
   Sofisticar para usar tags, lema, referências etc.
 
-- Acabar o WordCombinationChecker: não funciona por exemplo para Namorar (em casa) 
+- Acabar o WordCombinationChecker: não funciona por exemplo para Namorar (em casa)
+
+- Arrumar convenções de código (ComponentFactoryI)
 
 # CoGrOO 4.1.0
 
