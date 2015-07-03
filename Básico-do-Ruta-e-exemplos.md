@@ -1,5 +1,3 @@
-# Básico do Ruta e exemplos
-
 Todas as regras estão em um mesmo arquivo porque a versão atual do plugin do Ruta para Maven não suporta chamada de um script Ruta a partir de outro.
 
 ## Introdução
