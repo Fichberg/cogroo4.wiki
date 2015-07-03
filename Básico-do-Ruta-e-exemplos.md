@@ -2,9 +2,9 @@ Todas as regras estão em um mesmo arquivo porque a versão atual do plugin do R
 
 ## Introdução
 
-A referência principal (e única) do Ruta encontra-se a seguir:
+A referência principal (e única) do Ruta é [este manual] (https://uima.apache.org/d/ruta-current/tools.ruta.book.html), disponível também em [PDF](https://uima.apache.org/d/ruta-current/tools.ruta.book.pdf).
 
-https://uima.apache.org/d/ruta-current/tools.ruta.book.html
+
 
 O arquivo Main.ruta pode servir como exemplo de uso.
 
@@ -110,5 +110,5 @@ Atualmente o código que faz os testes supõe que há **no máximo um** problema
 
 ## Listas de e-mail do Ruta:
 
-- CoGrOO: http://ccsl.ime.usp.br/redmine/projects/cogroo/wiki/Listas_de_e-mail
-- RUTA: http://news.gmane.org/gmane.comp.apache.uima.general
+- [CoGrOO](http://ccsl.ime.usp.br/redmine/projects/cogroo/wiki/Listas_de_e-mail)
+- [RUTA](http://news.gmane.org/gmane.comp.apache.uima.general)
